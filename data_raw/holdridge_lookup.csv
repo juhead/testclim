@@ -1,0 +1,15 @@
+﻿city,Classified Raster,Triangle ,Match? ,,,,,,,,,,,,
+Honolulu,Subtropical dry forest,Subtropical very dry forest,N,,,,,,,,,,,,
+Pearl City ,Subtropical dry forest,Subtropical very dry forest,N,,,,,,,,,,,,
+Kailua,Subtropical dry forest,Subtropical very dry forest,N,,,,,,Honolulu,21.3156,-157.8581,23.58652,861.7,1.613037,Subtropical dry forest
+Mililani Town,Subtropical dry forest,Subtropical very dry forest,N,,,,,,Pearl City,21.3973,-157.9752,23.52376,706.7597,1.9614235,Subtropical dry forest
+Wailuku,Subtropical dry forest,Subtropical very dry forest,N,,,,,,Hilo,19.72411,-155.0868,22.62864,3622.8052,0.3680864,Subtropical wet forest
+Kaneohe,Subtropical moist forest,Subtropical dry forest,N,,,,,,Waipahu,21.3867,-158.0092,23.64418,594.4186,2.3440584,Tropical very dry forest
+Hilo,Subtropical wet forest,Subtropical moist forest,N,,,,,,Kailua,21.40241,-157.7405,23.60605,955.4544,1.4559613,Subtropical dry forest
+Kahului,Subtropical thorn woodland,Subtropical thorn woodland,Y,,,,,,Kaneohe,21.4039,-157.8001,23.20889,1615.3125,0.8467093,Subtropical moist forest
+Lihue,Tropical dry forest,Tropical dry forest,Y,,,,,,Kahului,20.8894,-156.4727,23.75725,429.419,3.2602534,Subtropical thorn woodland
+Kihei,Tropical thorn woodland,Tropical thorn woodland,Y,,,,,,Mililani Town,21.4482,-158.0142,22.32431,871.9348,1.5087962,Subtropical dry forest
+Waipahu,Tropical very dry forest,Tropical very dry forest,Y,,,,,,Ewa Genrty,21.3398,-158.0284,23.69678,547.8876,2.5487916,Tropical very dry forest
+Ewa Genrty,Tropical very dry forest,Tropical very dry forest,Y,,,,,,Kihei,20.7646,-156.4458,23.76867,278.5368,5.0287351,Tropical thorn woodland
+,,,,,,,,,Wailuku,20.89133,-156.506,23.21247,727.9178,1.879211,Subtropical dry forest
+,,,,,,,,,Lihue,21.9812,-159.3721,23.00842,1266.019,1.0709839,Tropical dry forest
