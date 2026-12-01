@@ -108,6 +108,13 @@ if (density_mode == "shared") {
   })
 }
 
+# This section checks which scenario is setting the maximum: here it is legacy 
+# WE DO NOT WANT IT TO BE LEGACY --> THEREFORE NEW SCRIPT TrianglePlots3.R
+# names(dens_list)
+# maxes <- sapply(dens_list, function(d) max(d$z, na.rm = TRUE))
+# sort(maxes, decreasing = TRUE)
+# names(which.max(maxes))
+
 # Plotting #####################################################################
 # Density color scheme 
 cols <- hcl.colors(50, "YlOrRd", rev = TRUE, alpha = 0.6)
@@ -120,10 +127,14 @@ tri_h    <- sqrt(3 / 4)
 belt_x   <- -(1 - label_y / tri_h) / 2 # left of triangle edge 
 line_end <- belt_x - 0.12
 
+
+HexLabs <- holdridgeLifeZonesUp
+HexLabs <- sub("Moist\nfurest", "Moist\nforest", HexLabs, fixed = TRUE)
+
 # Creating the actual tringle 
 plot_holdridge <- function(d, name, pct) {
   # Hexagon labels 
-  HoldridgePlot(hex.labels = holdridgeLifeZonesUp, hex.cex = 0.6)
+  HoldridgePlot(hex.labels = HexLabs, hex.cex = 0.65)
   # Adds horizontal latitudinal lines 
   HoldridgeBelts()
   image(d, add = TRUE, col = cols, zlim = c(0, 1))
@@ -146,11 +157,11 @@ plot_holdridge <- function(d, name, pct) {
   )
 }
 
-# Saving .png files for each scenario - check path and file name 
+# Saving .png files for each scenario - check path and file name
 for (nm in names(dens_list)) {
-  png(file.path("figures/tri_shared_scale", paste0("holdridge_tri_shared", nm, ".png")),
+  png(file.path("figures", paste0("holdridge_tri_", nm, ".png")),
       width = 10, height = 8, units = "in", res = 300)
-  par(mar = c(0, 0, 0, 0))                     
+  par(mar = c(0, 0, 0, 0))
   tryCatch(plot_holdridge(dens_list[[nm]], nm, pct_out[[nm]]),
            finally = dev.off())
 }
